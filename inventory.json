@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Laptop",
+        "price": 60500.00000000001,
+        "category": "Electronics",
+        "quantity": 3
+    },
+    {
+        "name": "Phone",
+        "price": 27500.000000000004,
+        "category": "Electronics",
+        "quantity": 10
+    },
+    {
+        "name": "Chair",
+        "price": 3300.0000000000005,
+        "category": "Furniture",
+        "quantity": 7
+    },
+    {
+        "name": "Table",
+        "price": 8800.0,
+        "category": "Furniture",
+        "quantity": 2
+    },
+    {
+        "name": "Headphones",
+        "price": 1650.0000000000002,
+        "category": "Accessories",
+        "quantity": 0
+    },
+    {
+        "name": "Keyboard",
+        "price": 1320.0,
+        "category": "Accessories",
+        "quantity": 6
+    }
+]

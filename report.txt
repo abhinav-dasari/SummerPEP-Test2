@@ -1,0 +1,3 @@
+Name: Abhi | Average: 91.33 | Grade: A
+Name: sai | Average: 87.33 | Grade: B
+Name: rishi | Average: 92.00 | Grade: A
